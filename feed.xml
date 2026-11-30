@@ -24,6 +24,17 @@
     <itunes:type>episodic</itunes:type>
 
     <item>
+      <title>Ep. 97 — Good Boss, Bad Boss (Bon cap, mal cap), de Robert I. Sutton</title>
+      <description>Com és realment treballar per a tu? Robert Sutton, professor a Stanford, explica com l'ombra del cap condiciona tot l'equip: eliminar primer allò que desmotiva, celebrar petites victòries, gestionar el ritme i fer d'escut humà. Resum i comentari del llibre en català.</description>
+      <enclosure url="https://op3.dev/e/raw.githubusercontent.com/RamonRamon1973/podcast-llibres/main/episodes/ep97.mp3" length="23147564" type="audio/mpeg"/>
+      <guid isPermaLink="false">gestio15-ep97</guid>
+      <pubDate>Mon, 30 Nov 2026 04:26:09 +0000</pubDate>
+      <itunes:duration>19:17</itunes:duration>
+      <itunes:episode>97</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+
+    <item>
       <title>Ep. 96 — Leadership and Self-Deception (Lideratge i autoengany), de L'Institut Arbinger</title>
       <description>Per què tants conflictes a l'empresa no són tècnics sinó humans? Un llibre en forma de paràbola sobre l'autoengany: com deixem de veure els altres com a persones, com ho paguem en equip i què podem fer demà mateix per sortir de la caixa. Resum i comentari del llibre en català.</description>
       <enclosure url="https://op3.dev/e/raw.githubusercontent.com/RamonRamon1973/podcast-llibres/main/episodes/ep96.mp3" length="24673964" type="audio/mpeg"/>
