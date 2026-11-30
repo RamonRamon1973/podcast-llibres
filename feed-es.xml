@@ -24,6 +24,17 @@
     <itunes:type>episodic</itunes:type>
 
     <item>
+      <title>Ep. 90 — The Mom Test (La prueba de la madre), de Rob Fitzpatrick</title>
+      <description>Cómo hacer preguntas que ni tu madre pueda responder con una mentira piadosa: las claves de Rob Fitzpatrick para validar ideas con clientes reales, evitar halagos y vaguedades, y pedir compromisos concretos.</description>
+      <enclosure url="https://op3.dev/e/raw.githubusercontent.com/RamonRamon1973/podcast-llibres/main/episodes-es/ep90.mp3" length="19728524" type="audio/mpeg"/>
+      <guid isPermaLink="false">gestion15es-ep90</guid>
+      <pubDate>Mon, 30 Nov 2026 04:50:03 +0000</pubDate>
+      <itunes:duration>16:26</itunes:duration>
+      <itunes:episode>90</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+
+    <item>
       <title>Ep. 89 — Humble Inquiry (Indagación humilde), de Edgar H. Schein</title>
       <description>Un libro breve sobre el arte de preguntar con humildad: cómo la indagación humilde derriba las barreras jerárquicas de la información y construye confianza en los equipos.</description>
       <enclosure url="https://op3.dev/e/raw.githubusercontent.com/RamonRamon1973/podcast-llibres/main/episodes-es/ep89.mp3" length="19639244" type="audio/mpeg"/>
