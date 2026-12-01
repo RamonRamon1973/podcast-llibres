@@ -24,6 +24,17 @@
     <itunes:type>episodic</itunes:type>
 
     <item>
+      <title>Ep. 91 — Trillion Dollar Coach (El entrenador del billón de dólares), de Eric Schmidt, Jonathan Rosenberg y Alan Eagle</title>
+      <description>Cómo Bill Campbell, el entrenador de Steve Jobs, Larry Page y Eric Schmidt, lideraba poniendo al equipo primero: franqueza con cariño, reuniones con estructura y redes de confianza. Las claves del libro y cinco acciones para aplicar mañana.</description>
+      <enclosure url="https://op3.dev/e/raw.githubusercontent.com/RamonRamon1973/podcast-llibres/main/episodes-es/ep91.mp3" length="18928844" type="audio/mpeg"/>
+      <guid isPermaLink="false">gestion15es-ep91</guid>
+      <pubDate>Tue, 01 Dec 2026 04:55:43 +0000</pubDate>
+      <itunes:duration>15:46</itunes:duration>
+      <itunes:episode>91</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+
+    <item>
       <title>Ep. 90 — The Mom Test (La prueba de la madre), de Rob Fitzpatrick</title>
       <description>Cómo hacer preguntas que ni tu madre pueda responder con una mentira piadosa: las claves de Rob Fitzpatrick para validar ideas con clientes reales, evitar halagos y vaguedades, y pedir compromisos concretos.</description>
       <enclosure url="https://op3.dev/e/raw.githubusercontent.com/RamonRamon1973/podcast-llibres/main/episodes-es/ep90.mp3" length="19728524" type="audio/mpeg"/>
