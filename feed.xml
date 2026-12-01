@@ -24,6 +24,17 @@
     <itunes:type>episodic</itunes:type>
 
     <item>
+      <title>Ep. 98 — Radical Focus (Focus radical), de Christina Wodtke</title>
+      <description>Una faula sobre una startup i un manual pràctic per aplicar els OKR de debò: un sol objectiu, resultats clau mesurables i una cadència setmanal de dilluns i divendres que protegeix el focus. Veurem el nivell de confiança, les mètriques de salut, l'art de dir no i cinc accions per començar demà. Resum i comentari del llibre en català.</description>
+      <enclosure url="https://op3.dev/e/raw.githubusercontent.com/RamonRamon1973/podcast-llibres/main/episodes/ep98.mp3" length="23679884" type="audio/mpeg"/>
+      <guid isPermaLink="false">gestio15-ep98</guid>
+      <pubDate>Tue, 01 Dec 2026 04:20:59 +0000</pubDate>
+      <itunes:duration>19:43</itunes:duration>
+      <itunes:episode>98</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+
+    <item>
       <title>Ep. 97 — Good Boss, Bad Boss (Bon cap, mal cap), de Robert I. Sutton</title>
       <description>Com és realment treballar per a tu? Robert Sutton, professor a Stanford, explica com l'ombra del cap condiciona tot l'equip: eliminar primer allò que desmotiva, celebrar petites victòries, gestionar el ritme i fer d'escut humà. Resum i comentari del llibre en català.</description>
       <enclosure url="https://op3.dev/e/raw.githubusercontent.com/RamonRamon1973/podcast-llibres/main/episodes/ep97.mp3" length="23147564" type="audio/mpeg"/>

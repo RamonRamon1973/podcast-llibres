@@ -104,3 +104,4 @@ Podcast diari de resums de llibres de gestió empresarial, en català.
 95. Seeing Around Corners (Veure més enllà de la cantonada) — Rita Gunther McGrath
 96. Leadership and Self-Deception (Lideratge i autoengany) — L'Institut Arbinger
 97. Good Boss, Bad Boss (Bon cap, mal cap) — Robert I. Sutton
+98. Radical Focus (Focus radical) — Christina Wodtke
