@@ -105,3 +105,4 @@ Podcast diari de resums de llibres de gestió empresarial, en català.
 96. Leadership and Self-Deception (Lideratge i autoengany) — L'Institut Arbinger
 97. Good Boss, Bad Boss (Bon cap, mal cap) — Robert I. Sutton
 98. Radical Focus (Focus radical) — Christina Wodtke
+99. The E-Myth Revisited (El mite de l'emprenedor, revisitat) — Michael E. Gerber
