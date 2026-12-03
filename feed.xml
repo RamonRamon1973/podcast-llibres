@@ -24,6 +24,17 @@
     <itunes:type>episodic</itunes:type>
 
     <item>
+      <title>Ep. 100 — Competing in the Age of AI (Competir en l'era de la intel·ligència artificial), de Marco Iansiti i Karim Lakhani</title>
+      <description>Episodi cent! Els professors de Harvard Marco Iansiti i Karim Lakhani expliquen com la intel·ligència artificial canvia la naturalesa de l'empresa i de la competència: la fàbrica d'analítica, el cas d'Ant Group, les col·lisions entre sectors i les cinc accions per començar demà. Resum i comentari del llibre en català.</description>
+      <enclosure url="https://op3.dev/e/raw.githubusercontent.com/RamonRamon1973/podcast-llibres/main/episodes/ep100.mp3" length="24364364" type="audio/mpeg"/>
+      <guid isPermaLink="false">gestio15-ep100</guid>
+      <pubDate>Thu, 03 Dec 2026 04:20:32 +0000</pubDate>
+      <itunes:duration>20:18</itunes:duration>
+      <itunes:episode>100</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+
+    <item>
       <title>Ep. 99 — The E-Myth Revisited (El mite de l'emprenedor, revisitat), de Michael E. Gerber</title>
       <description>Per què molts propietaris de petits negocis acaben tenint una feina i no una empresa? Michael Gerber explica la diferència entre el tècnic, el gestor i l'emprenedor, la idea de construir el negoci com un prototip replicable i com passar de treballar dins del negoci a treballar en el negoci. Resum i comentari del llibre en català.</description>
       <enclosure url="https://op3.dev/e/raw.githubusercontent.com/RamonRamon1973/podcast-llibres/main/episodes/ep99.mp3" length="23221964" type="audio/mpeg"/>

@@ -106,3 +106,4 @@ Podcast diari de resums de llibres de gestió empresarial, en català.
 97. Good Boss, Bad Boss (Bon cap, mal cap) — Robert I. Sutton
 98. Radical Focus (Focus radical) — Christina Wodtke
 99. The E-Myth Revisited (El mite de l'emprenedor, revisitat) — Michael E. Gerber
+100. Competing in the Age of AI (Competir en l'era de la intel·ligència artificial) — Marco Iansiti i Karim Lakhani
