@@ -24,6 +24,17 @@
     <itunes:type>episodic</itunes:type>
 
     <item>
+      <title>Ep. 93 — Superforecasting (Superpronosticadores), de Philip Tetlock y Dan Gardner, de Philip Tetlock y Dan Gardner</title>
+      <description>¿Puedes mejorar la calidad de tus predicciones? Philip Tetlock y Dan Gardner explican cómo un grupo de voluntarios corrientes, los superpronosticadores, superó a analistas profesionales gracias a una forma distinta de pensar: poner números, empezar por la visión desde fuera, descomponer los problemas y actualizar las creencias poco a poco. Encontrarás también los límites del método y cinco acciones para aplicar mañana.</description>
+      <enclosure url="https://op3.dev/e/raw.githubusercontent.com/RamonRamon1973/podcast-llibres/main/episodes-es/ep93.mp3" length="20691884" type="audio/mpeg"/>
+      <guid isPermaLink="false">gestion15es-ep93</guid>
+      <pubDate>Fri, 04 Dec 2026 04:55:49 +0000</pubDate>
+      <itunes:duration>17:14</itunes:duration>
+      <itunes:episode>93</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+
+    <item>
       <title>Ep. 92 — Getting to Yes (Obtenga el sí), de Roger Fisher, William Ury y Bruce Patton</title>
       <description>Cómo negociar sin destruir la relación: separar a las personas del problema, centrarse en intereses y no en posiciones, inventar opciones de beneficio mutuo y usar criterios objetivos. Las claves del clásico de Harvard y cinco acciones para aplicar mañana.</description>
       <enclosure url="https://op3.dev/e/raw.githubusercontent.com/RamonRamon1973/podcast-llibres/main/episodes-es/ep92.mp3" length="20237324" type="audio/mpeg"/>
