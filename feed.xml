@@ -24,6 +24,17 @@
     <itunes:type>episodic</itunes:type>
 
     <item>
+      <title>Ep. 102 — Scrum: l'art de fer el doble de feina en la meitat de temps, de Jeff Sutherland</title>
+      <description>Un pilot de caça convertit en enginyer ens explica com treballar en cicles curts, equips petits i prioritats clares. Descobreix d'on ve Scrum, per què funciona i com aplicar-lo demà mateix sense caure en el ritual buit. Resum i comentari del llibre en català.</description>
+      <enclosure url="https://op3.dev/e/raw.githubusercontent.com/RamonRamon1973/podcast-llibres/main/episodes/ep102.mp3" length="23471084" type="audio/mpeg"/>
+      <guid isPermaLink="false">gestio15-ep102</guid>
+      <pubDate>Mon, 07 Dec 2026 04:25:31 +0000</pubDate>
+      <itunes:duration>19:33</itunes:duration>
+      <itunes:episode>102</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+
+    <item>
       <title>Ep. 101 — The Art of Action (L'art de l'acció), de Stephen Bungay</title>
       <description>Com tancar la distància entre el pla i el resultat? Stephen Bungay recupera la direcció per missions de l'exèrcit prussià i explica els tres abismes —coneixement, alineació i efectes—, la importància de comunicar la intenció i no les tasques, i eines simples com el backbrief per dirigir equips amb autonomia i disciplina. Resum i comentari del llibre en català.</description>
       <enclosure url="https://op3.dev/e/raw.githubusercontent.com/RamonRamon1973/podcast-llibres/main/episodes/ep101.mp3" length="23756684" type="audio/mpeg"/>

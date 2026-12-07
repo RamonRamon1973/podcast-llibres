@@ -108,3 +108,4 @@ Podcast diari de resums de llibres de gestió empresarial, en català.
 99. The E-Myth Revisited (El mite de l'emprenedor, revisitat) — Michael E. Gerber
 100. Competing in the Age of AI (Competir en l'era de la intel·ligència artificial) — Marco Iansiti i Karim Lakhani
 101. The Art of Action (L'art de l'acció) — Stephen Bungay
+102. Scrum: l'art de fer el doble de feina en la meitat de temps — Jeff Sutherland
