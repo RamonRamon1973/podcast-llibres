@@ -24,6 +24,17 @@
     <itunes:type>episodic</itunes:type>
 
     <item>
+      <title>Ep. 103 — Els principis de la direcció científica, de Frederick Winslow Taylor</title>
+      <description>Tornem a l'origen de la gestió moderna amb el llibre de Frederick Winslow Taylor, publicat el 1911. Explorem l'estudi de mètodes, la planificació de la feina i la selecció i formació del personal, i també les crítiques que ha rebut: una visió pobra de la motivació i la separació entre qui pensa i qui executa. Acabem amb cinc accions pràctiques per aplicar el millor de Taylor sense perdre de vista les persones.</description>
+      <enclosure url="https://op3.dev/e/raw.githubusercontent.com/RamonRamon1973/podcast-llibres/main/episodes/ep103.mp3" length="24269804" type="audio/mpeg"/>
+      <guid isPermaLink="false">gestio15-ep103</guid>
+      <pubDate>Tue, 08 Dec 2026 04:51:36 +0000</pubDate>
+      <itunes:duration>20:13</itunes:duration>
+      <itunes:episode>103</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+
+    <item>
       <title>Ep. 102 — Scrum: l'art de fer el doble de feina en la meitat de temps, de Jeff Sutherland</title>
       <description>Un pilot de caça convertit en enginyer ens explica com treballar en cicles curts, equips petits i prioritats clares. Descobreix d'on ve Scrum, per què funciona i com aplicar-lo demà mateix sense caure en el ritual buit. Resum i comentari del llibre en català.</description>
       <enclosure url="https://op3.dev/e/raw.githubusercontent.com/RamonRamon1973/podcast-llibres/main/episodes/ep102.mp3" length="23471084" type="audio/mpeg"/>
