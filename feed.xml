@@ -24,6 +24,17 @@
     <itunes:type>episodic</itunes:type>
 
     <item>
+      <title>Ep. 104 — The Checklist Manifesto (El manifest de la llista de comprovació), de Atul Gawande</title>
+      <description>Per què els professionals més experts fallen en les tasques bàsiques i com una llista curta, ben dissenyada i usada en equip pot evitar errors cars. Del quiròfan a la cabina d'un avió, Atul Gawande explica com combinar disciplina i criteri, amb accions pràctiques per aplicar demà mateix a la teva empresa.</description>
+      <enclosure url="https://op3.dev/e/raw.githubusercontent.com/RamonRamon1973/podcast-llibres/main/episodes/ep104.mp3" length="23647724" type="audio/mpeg"/>
+      <guid isPermaLink="false">gestio15-ep104</guid>
+      <pubDate>Wed, 09 Dec 2026 04:19:41 +0000</pubDate>
+      <itunes:duration>19:42</itunes:duration>
+      <itunes:episode>104</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+
+    <item>
       <title>Ep. 103 — Els principis de la direcció científica, de Frederick Winslow Taylor</title>
       <description>Tornem a l'origen de la gestió moderna amb el llibre de Frederick Winslow Taylor, publicat el 1911. Explorem l'estudi de mètodes, la planificació de la feina i la selecció i formació del personal, i també les crítiques que ha rebut: una visió pobra de la motivació i la separació entre qui pensa i qui executa. Acabem amb cinc accions pràctiques per aplicar el millor de Taylor sense perdre de vista les persones.</description>
       <enclosure url="https://op3.dev/e/raw.githubusercontent.com/RamonRamon1973/podcast-llibres/main/episodes/ep103.mp3" length="24269804" type="audio/mpeg"/>

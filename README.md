@@ -110,3 +110,4 @@ Podcast diari de resums de llibres de gestió empresarial, en català.
 101. The Art of Action (L'art de l'acció) — Stephen Bungay
 102. Scrum: l'art de fer el doble de feina en la meitat de temps — Jeff Sutherland
 103. Els principis de la direcció científica — Frederick Winslow Taylor
+104. The Checklist Manifesto (El manifest de la llista de comprovació) — Atul Gawande
