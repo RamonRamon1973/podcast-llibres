@@ -24,6 +24,17 @@
     <itunes:type>episodic</itunes:type>
 
     <item>
+      <title>Ep. 96 — Leadership and Self-Deception (Liderazgo y autoengaño), de el Instituto Arbinger</title>
+      <description>¿Por qué tantos conflictos en la empresa no son técnicos sino humanos? Una parábola sobre el autoengaño: cómo dejamos de ver a los demás como personas, cuánto nos cuesta en el equipo y qué podemos hacer mañana mismo para salir de la caja. Resumen y comentario del libro en castellano.</description>
+      <enclosure url="https://op3.dev/e/raw.githubusercontent.com/RamonRamon1973/podcast-llibres/main/episodes-es/ep96.mp3" length="20762924" type="audio/mpeg"/>
+      <guid isPermaLink="false">gestion15es-ep96</guid>
+      <pubDate>Wed, 09 Dec 2026 04:53:26 +0000</pubDate>
+      <itunes:duration>17:18</itunes:duration>
+      <itunes:episode>96</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+
+    <item>
       <title>Ep. 95 — Seeing Around Corners (Ver más allá de la esquina), de Rita Gunther McGrath</title>
       <description>Cómo detectar las señales débiles del cambio antes de que sea evidente: puntos de inflexión, fuerzas de diez veces y planificación guiada por el descubrimiento, según Rita McGrath.</description>
       <enclosure url="https://op3.dev/e/raw.githubusercontent.com/RamonRamon1973/podcast-llibres/main/episodes-es/ep95.mp3" length="19237004" type="audio/mpeg"/>
