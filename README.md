@@ -111,3 +111,4 @@ Podcast diari de resums de llibres de gestió empresarial, en català.
 102. Scrum: l'art de fer el doble de feina en la meitat de temps — Jeff Sutherland
 103. Els principis de la direcció científica — Frederick Winslow Taylor
 104. The Checklist Manifesto (El manifest de la llista de comprovació) — Atul Gawande
+105. La intel·ligència emocional (Emotional Intelligence) — Daniel Goleman
