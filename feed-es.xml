@@ -24,6 +24,17 @@
     <itunes:type>episodic</itunes:type>
 
     <item>
+      <title>Ep. 97 — Good Boss, Bad Boss (Buen jefe, mal jefe), de Robert I. Sutton</title>
+      <description>Robert Sutton, profesor de Stanford, nos pone ante el espejo: la sombra del jefe, eliminar primero los venenos, las pequeñas victorias, el ritmo y el escudo humano. Cinco ideas y cinco acciones para mañana.</description>
+      <enclosure url="https://op3.dev/e/raw.githubusercontent.com/RamonRamon1973/podcast-llibres/main/episodes-es/ep97.mp3" length="19465964" type="audio/mpeg"/>
+      <guid isPermaLink="false">gestion15es-ep97</guid>
+      <pubDate>Thu, 10 Dec 2026 04:48:29 +0000</pubDate>
+      <itunes:duration>16:13</itunes:duration>
+      <itunes:episode>97</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+
+    <item>
       <title>Ep. 96 — Leadership and Self-Deception (Liderazgo y autoengaño), de el Instituto Arbinger</title>
       <description>¿Por qué tantos conflictos en la empresa no son técnicos sino humanos? Una parábola sobre el autoengaño: cómo dejamos de ver a los demás como personas, cuánto nos cuesta en el equipo y qué podemos hacer mañana mismo para salir de la caja. Resumen y comentario del libro en castellano.</description>
       <enclosure url="https://op3.dev/e/raw.githubusercontent.com/RamonRamon1973/podcast-llibres/main/episodes-es/ep96.mp3" length="20762924" type="audio/mpeg"/>
