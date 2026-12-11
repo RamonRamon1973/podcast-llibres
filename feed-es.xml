@@ -24,6 +24,17 @@
     <itunes:type>episodic</itunes:type>
 
     <item>
+      <title>Ep. 98 — Radical Focus (Enfoque radical), de Christina Wodtke</title>
+      <description>Un libro que combina una fábula sobre una startup con un manual práctico de OKR: un único objetivo, resultados clave medibles, cadencia semanal de lunes y viernes y nivel de confianza.</description>
+      <enclosure url="https://op3.dev/e/raw.githubusercontent.com/RamonRamon1973/podcast-llibres/main/episodes-es/ep98.mp3" length="20045324" type="audio/mpeg"/>
+      <guid isPermaLink="false">gestion15es-ep98</guid>
+      <pubDate>Fri, 11 Dec 2026 04:47:48 +0000</pubDate>
+      <itunes:duration>16:42</itunes:duration>
+      <itunes:episode>98</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+
+    <item>
       <title>Ep. 97 — Good Boss, Bad Boss (Buen jefe, mal jefe), de Robert I. Sutton</title>
       <description>Robert Sutton, profesor de Stanford, nos pone ante el espejo: la sombra del jefe, eliminar primero los venenos, las pequeñas victorias, el ritmo y el escudo humano. Cinco ideas y cinco acciones para mañana.</description>
       <enclosure url="https://op3.dev/e/raw.githubusercontent.com/RamonRamon1973/podcast-llibres/main/episodes-es/ep97.mp3" length="19465964" type="audio/mpeg"/>
