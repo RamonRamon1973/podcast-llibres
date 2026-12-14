@@ -24,6 +24,17 @@
     <itunes:type>episodic</itunes:type>
 
     <item>
+      <title>Ep. 107 — Rebel Ideas (Idees rebels), de Matthew Syed</title>
+      <description>Per què equips plens de gent brillant prenen decisions col·lectives desastroses? Matthew Syed explica que la clau és la diversitat cognitiva: punts cecs compartits, cambres de ressonància, jerarquies que callen els dubtes i innovació com a recombinació d'idees. Amb accions concretes per aplicar demà. Resum i comentari del llibre en català.</description>
+      <enclosure url="https://op3.dev/e/raw.githubusercontent.com/RamonRamon1973/podcast-llibres/main/episodes/ep107.mp3" length="23673644" type="audio/mpeg"/>
+      <guid isPermaLink="false">gestio15-ep107</guid>
+      <pubDate>Mon, 14 Dec 2026 04:22:04 +0000</pubDate>
+      <itunes:duration>19:43</itunes:duration>
+      <itunes:episode>107</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+
+    <item>
       <title>Ep. 106 — Execution (Execució), de Larry Bossidy i Ram Charan</title>
       <description>Per què tantes bones estratègies no arriben mai a res? Larry Bossidy i Ram Charan defensen que l'execució és una disciplina i la tasca principal del líder: persones, estratègia i operacions, set comportaments clau i el seguiment constant. Resum i comentari del llibre en català.</description>
       <enclosure url="https://op3.dev/e/raw.githubusercontent.com/RamonRamon1973/podcast-llibres/main/episodes/ep106.mp3" length="24549644" type="audio/mpeg"/>

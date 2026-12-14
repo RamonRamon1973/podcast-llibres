@@ -113,3 +113,4 @@ Podcast diari de resums de llibres de gestió empresarial, en català.
 104. The Checklist Manifesto (El manifest de la llista de comprovació) — Atul Gawande
 105. La intel·ligència emocional (Emotional Intelligence) — Daniel Goleman
 106. Execution (Execució) — Larry Bossidy i Ram Charan
+107. Rebel Ideas (Idees rebels) — Matthew Syed
