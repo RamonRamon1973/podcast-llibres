@@ -24,6 +24,17 @@
     <itunes:type>episodic</itunes:type>
 
     <item>
+      <title>Ep. 99 — Ep. 99 — The E-Myth Revisited (El mito del emprendedor, revisado), de Michael E. Gerber, de Michael E. Gerber</title>
+      <description>Hoy resumimos The E-Myth Revisited, de Michael E. Gerber: por qué ser bueno en un oficio no te convierte en empresario, y cómo pasar de trabajar dentro de tu negocio a trabajar en tu negocio. Tres personalidades, prototipo, organigrama por funciones y cinco acciones para empezar mañana.</description>
+      <enclosure url="https://op3.dev/e/raw.githubusercontent.com/RamonRamon1973/podcast-llibres/main/episodes-es/ep99.mp3" length="19365164" type="audio/mpeg"/>
+      <guid isPermaLink="false">gestion15es-ep99</guid>
+      <pubDate>Mon, 14 Dec 2026 04:45:43 +0000</pubDate>
+      <itunes:duration>16:08</itunes:duration>
+      <itunes:episode>99</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+
+    <item>
       <title>Ep. 98 — Radical Focus (Enfoque radical), de Christina Wodtke</title>
       <description>Un libro que combina una fábula sobre una startup con un manual práctico de OKR: un único objetivo, resultados clave medibles, cadencia semanal de lunes y viernes y nivel de confianza.</description>
       <enclosure url="https://op3.dev/e/raw.githubusercontent.com/RamonRamon1973/podcast-llibres/main/episodes-es/ep98.mp3" length="20045324" type="audio/mpeg"/>
