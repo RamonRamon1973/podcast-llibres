@@ -24,6 +24,17 @@
     <itunes:type>episodic</itunes:type>
 
     <item>
+      <title>Ep. 109 — Peopleware (Gent i programari), de Tom DeMarco i Timothy Lister</title>
+      <description>Els problemes de fons dels equips no són tecnològics, sinó humans. Un clàssic sobre per què les hores extres, les interrupcions i els terminis impossibles destrueixen el rendiment, i què pot fer un directiu per protegir el temps de pensar i la cohesió de l'equip. Resum i comentari del llibre en català.</description>
+      <enclosure url="https://op3.dev/e/raw.githubusercontent.com/RamonRamon1973/podcast-llibres/main/episodes/ep109.mp3" length="23600684" type="audio/mpeg"/>
+      <guid isPermaLink="false">gestio15-ep109</guid>
+      <pubDate>Wed, 16 Dec 2026 04:28:54 +0000</pubDate>
+      <itunes:duration>19:39</itunes:duration>
+      <itunes:episode>109</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+
+    <item>
       <title>Ep. 108 — Converses difícils (Difficult Conversations), de Douglas Stone, Bruce Patton i Sheila Heen</title>
       <description>Per què les converses que més evitem són les que més importen? Un clàssic del Harvard Negotiation Project que descobreix que cada conversa difícil són tres: la dels fets, la dels sentiments i la de la identitat. Hi trobaràs la tercera història, la diferència entre intenció i impacte i accions concretes per començar demà. Resum i comentari del llibre en català.</description>
       <enclosure url="https://op3.dev/e/raw.githubusercontent.com/RamonRamon1973/podcast-llibres/main/episodes/ep108.mp3" length="23699084" type="audio/mpeg"/>

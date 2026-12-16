@@ -115,3 +115,4 @@ Podcast diari de resums de llibres de gestió empresarial, en català.
 106. Execution (Execució) — Larry Bossidy i Ram Charan
 107. Rebel Ideas (Idees rebels) — Matthew Syed
 108. Converses difícils (Difficult Conversations) — Douglas Stone, Bruce Patton i Sheila Heen
+109. Peopleware (Gent i programari) — Tom DeMarco i Timothy Lister
