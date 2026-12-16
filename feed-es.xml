@@ -24,6 +24,17 @@
     <itunes:type>episodic</itunes:type>
 
     <item>
+      <title>Ep. 101 — The Art of Action (El arte de la acción), de Stephen Bungay</title>
+      <description>¿Cómo cerrar la distancia entre el plan y el resultado? Stephen Bungay recupera la dirección por misiones del ejército prusiano y explica los tres abismos —conocimiento, alineación y efectos—, la importancia de comunicar la intención y no las tareas, y herramientas simples como el backbrief para dirigir equipos con autonomía y disciplina. Resumen y comentario del libro en castellano.</description>
+      <enclosure url="https://op3.dev/e/raw.githubusercontent.com/RamonRamon1973/podcast-llibres/main/episodes-es/ep101.mp3" length="20067404" type="audio/mpeg"/>
+      <guid isPermaLink="false">gestion15es-ep101</guid>
+      <pubDate>Wed, 16 Dec 2026 04:57:39 +0000</pubDate>
+      <itunes:duration>16:43</itunes:duration>
+      <itunes:episode>101</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+
+    <item>
       <title>Ep. 100 — Competing in the Age of AI (Competir en la era de la inteligencia artificial), de Marco Iansiti y Karim Lakhani</title>
       <description>Episodio 100: cómo la inteligencia artificial cambia la naturaleza de la empresa y de la competencia, con la idea de la fábrica de IA, el caso de Ant Group y cinco acciones para aplicar mañana mismo.</description>
       <enclosure url="https://op3.dev/e/raw.githubusercontent.com/RamonRamon1973/podcast-llibres/main/episodes-es/ep100.mp3" length="20144204" type="audio/mpeg"/>
