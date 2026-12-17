@@ -24,6 +24,17 @@
     <itunes:type>episodic</itunes:type>
 
     <item>
+      <title>Ep. 102 — Scrum: el arte de hacer el doble de trabajo en la mitad de tiempo, de Jeff Sutherland</title>
+      <description>Scrum, de Jeff Sutherland: ciclos cortos, equipos pequeños y autónomos, prioridades claras y retrospectivas para trabajar mejor, con una mirada crítica y cinco acciones para aplicar mañana mismo.</description>
+      <enclosure url="https://op3.dev/e/raw.githubusercontent.com/RamonRamon1973/podcast-llibres/main/episodes-es/ep102.mp3" length="19689164" type="audio/mpeg"/>
+      <guid isPermaLink="false">gestion15es-ep102</guid>
+      <pubDate>Thu, 17 Dec 2026 04:52:15 +0000</pubDate>
+      <itunes:duration>16:24</itunes:duration>
+      <itunes:episode>102</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+
+    <item>
       <title>Ep. 101 — The Art of Action (El arte de la acción), de Stephen Bungay</title>
       <description>¿Cómo cerrar la distancia entre el plan y el resultado? Stephen Bungay recupera la dirección por misiones del ejército prusiano y explica los tres abismos —conocimiento, alineación y efectos—, la importancia de comunicar la intención y no las tareas, y herramientas simples como el backbrief para dirigir equipos con autonomía y disciplina. Resumen y comentario del libro en castellano.</description>
       <enclosure url="https://op3.dev/e/raw.githubusercontent.com/RamonRamon1973/podcast-llibres/main/episodes-es/ep101.mp3" length="20067404" type="audio/mpeg"/>
