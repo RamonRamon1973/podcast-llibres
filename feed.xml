@@ -24,6 +24,17 @@
     <itunes:type>episodic</itunes:type>
 
     <item>
+      <title>Ep. 110 — Lean Thinking (Pensar en lean), de James P. Womack i Daniel T. Jones</title>
+      <description>Un clàssic que desmunta el mite del lean com a simple retallada de costos. Womack i Jones expliquen els cinc principis —valor, flux de valor, flux, estirar i perfecció— amb casos com Lantech, Wiremold i Porsche, una nota crítica i cinc accions per aplicar demà. Resum i comentari del llibre en català.</description>
+      <enclosure url="https://op3.dev/e/raw.githubusercontent.com/RamonRamon1973/podcast-llibres/main/episodes/ep110.mp3" length="25098284" type="audio/mpeg"/>
+      <guid isPermaLink="false">gestio15-ep110</guid>
+      <pubDate>Thu, 17 Dec 2026 04:20:27 +0000</pubDate>
+      <itunes:duration>20:54</itunes:duration>
+      <itunes:episode>110</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+
+    <item>
       <title>Ep. 109 — Peopleware (Gent i programari), de Tom DeMarco i Timothy Lister</title>
       <description>Els problemes de fons dels equips no són tecnològics, sinó humans. Un clàssic sobre per què les hores extres, les interrupcions i els terminis impossibles destrueixen el rendiment, i què pot fer un directiu per protegir el temps de pensar i la cohesió de l'equip. Resum i comentari del llibre en català.</description>
       <enclosure url="https://op3.dev/e/raw.githubusercontent.com/RamonRamon1973/podcast-llibres/main/episodes/ep109.mp3" length="23600684" type="audio/mpeg"/>
