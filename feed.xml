@@ -24,6 +24,17 @@
     <itunes:type>episodic</itunes:type>
 
     <item>
+      <title>Ep. 111 — Team Topologies (Topologies d'equips), de Matthew Skelton i Manuel Pais</title>
+      <description>Com s'organitzen els equips determina què lliures al client. Skelton i Pais proposen equips petits i estables, atenció a la càrrega cognitiva, quatre tipus d'equip i tres modes d'interacció. Un llibre per dissenyar l'organització a propòsit i no per inèrcia. Resum i comentari del llibre en català.</description>
+      <enclosure url="https://op3.dev/e/raw.githubusercontent.com/RamonRamon1973/podcast-llibres/main/episodes/ep111.mp3" length="24348524" type="audio/mpeg"/>
+      <guid isPermaLink="false">gestio15-ep111</guid>
+      <pubDate>Fri, 18 Dec 2026 04:26:46 +0000</pubDate>
+      <itunes:duration>20:17</itunes:duration>
+      <itunes:episode>111</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+
+    <item>
       <title>Ep. 110 — Lean Thinking (Pensar en lean), de James P. Womack i Daniel T. Jones</title>
       <description>Un clàssic que desmunta el mite del lean com a simple retallada de costos. Womack i Jones expliquen els cinc principis —valor, flux de valor, flux, estirar i perfecció— amb casos com Lantech, Wiremold i Porsche, una nota crítica i cinc accions per aplicar demà. Resum i comentari del llibre en català.</description>
       <enclosure url="https://op3.dev/e/raw.githubusercontent.com/RamonRamon1973/podcast-llibres/main/episodes/ep110.mp3" length="25098284" type="audio/mpeg"/>
