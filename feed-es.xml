@@ -24,6 +24,17 @@
     <itunes:type>episodic</itunes:type>
 
     <item>
+      <title>Ep. 103 — Los principios de la dirección científica (The Principles of Scientific Management), de Frederick Winslow Taylor</title>
+      <description>Un clásico incómodo que está en el origen de la gestión moderna. Taylor propone estudiar el trabajo con método: observar, medir y experimentar. Repasamos sus cuatro principios, los casos de las palas y los lingotes, la herencia de Gantt y los Gilbreth, una nota crítica y cinco acciones para aplicar mañana. Resumen y comentario del libro en castellano.</description>
+      <enclosure url="https://op3.dev/e/raw.githubusercontent.com/RamonRamon1973/podcast-llibres/main/episodes-es/ep103.mp3" length="20215244" type="audio/mpeg"/>
+      <guid isPermaLink="false">gestion15es-ep103</guid>
+      <pubDate>Fri, 18 Dec 2026 04:44:23 +0000</pubDate>
+      <itunes:duration>16:50</itunes:duration>
+      <itunes:episode>103</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+
+    <item>
       <title>Ep. 102 — Scrum: el arte de hacer el doble de trabajo en la mitad de tiempo, de Jeff Sutherland</title>
       <description>Scrum, de Jeff Sutherland: ciclos cortos, equipos pequeños y autónomos, prioridades claras y retrospectivas para trabajar mejor, con una mirada crítica y cinco acciones para aplicar mañana mismo.</description>
       <enclosure url="https://op3.dev/e/raw.githubusercontent.com/RamonRamon1973/podcast-llibres/main/episodes-es/ep102.mp3" length="19689164" type="audio/mpeg"/>
