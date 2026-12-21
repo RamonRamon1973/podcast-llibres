@@ -24,6 +24,17 @@
     <itunes:type>episodic</itunes:type>
 
     <item>
+      <title>Ep. 104 — El manifiesto de la lista de comprobación (The Checklist Manifesto), de Atul Gawande</title>
+      <description>Las listas de comprobación como herramienta para fallar menos en lo básico. Gawande muestra cómo una lista breve salvó aviones, quirófanos y obras, con los casos de la OMS y de Pronovost. Repasamos sus ideas clave, tres notas críticas y cinco acciones para aplicar mañana. Resumen y comentario del libro en castellano.</description>
+      <enclosure url="https://op3.dev/e/raw.githubusercontent.com/RamonRamon1973/podcast-llibres/main/episodes-es/ep104.mp3" length="19813484" type="audio/mpeg"/>
+      <guid isPermaLink="false">gestion15es-ep104</guid>
+      <pubDate>Mon, 21 Dec 2026 04:45:22 +0000</pubDate>
+      <itunes:duration>16:30</itunes:duration>
+      <itunes:episode>104</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+
+    <item>
       <title>Ep. 103 — Los principios de la dirección científica (The Principles of Scientific Management), de Frederick Winslow Taylor</title>
       <description>Un clásico incómodo que está en el origen de la gestión moderna. Taylor propone estudiar el trabajo con método: observar, medir y experimentar. Repasamos sus cuatro principios, los casos de las palas y los lingotes, la herencia de Gantt y los Gilbreth, una nota crítica y cinco acciones para aplicar mañana. Resumen y comentario del libro en castellano.</description>
       <enclosure url="https://op3.dev/e/raw.githubusercontent.com/RamonRamon1973/podcast-llibres/main/episodes-es/ep103.mp3" length="20215244" type="audio/mpeg"/>
