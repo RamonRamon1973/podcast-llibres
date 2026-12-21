@@ -118,3 +118,4 @@ Podcast diari de resums de llibres de gestió empresarial, en català.
 109. Peopleware (Gent i programari) — Tom DeMarco i Timothy Lister
 110. Lean Thinking (Pensar en lean) — James P. Womack i Daniel T. Jones
 111. Team Topologies (Topologies d'equips) — Matthew Skelton i Manuel Pais
+112. Co-opetition (Coopetència) — Adam Brandenburger i Barry Nalebuff

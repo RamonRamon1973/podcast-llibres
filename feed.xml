@@ -24,6 +24,17 @@
     <itunes:type>episodic</itunes:type>
 
     <item>
+      <title>Ep. 112 — Co-opetition (Coopetència), de Adam Brandenburger i Barry Nalebuff</title>
+      <description>Competir i cooperar alhora: la xarxa de valor, els complementadors, el valor afegit i les cinc palanques del joc (jugadors, valors afegits, regles, tàctiques i abast). Un llibre clau per entendre que, en els negocis, no cal que l'altre perdi perquè tu guanyis. Resum i comentari del llibre en català.</description>
+      <enclosure url="https://op3.dev/e/raw.githubusercontent.com/RamonRamon1973/podcast-llibres/main/episodes/ep112.mp3" length="23723564" type="audio/mpeg"/>
+      <guid isPermaLink="false">gestio15-ep112</guid>
+      <pubDate>Mon, 21 Dec 2026 04:23:40 +0000</pubDate>
+      <itunes:duration>19:46</itunes:duration>
+      <itunes:episode>112</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+
+    <item>
       <title>Ep. 111 — Team Topologies (Topologies d'equips), de Matthew Skelton i Manuel Pais</title>
       <description>Com s'organitzen els equips determina què lliures al client. Skelton i Pais proposen equips petits i estables, atenció a la càrrega cognitiva, quatre tipus d'equip i tres modes d'interacció. Un llibre per dissenyar l'organització a propòsit i no per inèrcia. Resum i comentari del llibre en català.</description>
       <enclosure url="https://op3.dev/e/raw.githubusercontent.com/RamonRamon1973/podcast-llibres/main/episodes/ep111.mp3" length="24348524" type="audio/mpeg"/>
