@@ -119,3 +119,4 @@ Podcast diari de resums de llibres de gestió empresarial, en català.
 110. Lean Thinking (Pensar en lean) — James P. Womack i Daniel T. Jones
 111. Team Topologies (Topologies d'equips) — Matthew Skelton i Manuel Pais
 112. Co-opetition (Coopetència) — Adam Brandenburger i Barry Nalebuff
+113. Competing on Analytics (Competir amb l'analítica) — Thomas Davenport i Jeanne Harris

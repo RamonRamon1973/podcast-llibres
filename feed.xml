@@ -24,6 +24,17 @@
     <itunes:type>episodic</itunes:type>
 
     <item>
+      <title>Ep. 113 — Competing on Analytics (Competir amb l'analítica), de Thomas Davenport i Jeanne Harris</title>
+      <description>Com les empreses que decideixen amb dades i experiments construeixen un avantatge difícil de copiar. Els casos de Harrah's i Capital One, el model de cinc etapes de maduresa analítica i quatre accions per començar demà. Resum i comentari del llibre en català.</description>
+      <enclosure url="https://op3.dev/e/raw.githubusercontent.com/RamonRamon1973/podcast-llibres/main/episodes/ep113.mp3" length="23300684" type="audio/mpeg"/>
+      <guid isPermaLink="false">gestio15-ep113</guid>
+      <pubDate>Tue, 22 Dec 2026 04:24:00 +0000</pubDate>
+      <itunes:duration>19:24</itunes:duration>
+      <itunes:episode>113</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+
+    <item>
       <title>Ep. 112 — Co-opetition (Coopetència), de Adam Brandenburger i Barry Nalebuff</title>
       <description>Competir i cooperar alhora: la xarxa de valor, els complementadors, el valor afegit i les cinc palanques del joc (jugadors, valors afegits, regles, tàctiques i abast). Un llibre clau per entendre que, en els negocis, no cal que l'altre perdi perquè tu guanyis. Resum i comentari del llibre en català.</description>
       <enclosure url="https://op3.dev/e/raw.githubusercontent.com/RamonRamon1973/podcast-llibres/main/episodes/ep112.mp3" length="23723564" type="audio/mpeg"/>
