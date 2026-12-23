@@ -120,3 +120,4 @@ Podcast diari de resums de llibres de gestió empresarial, en català.
 111. Team Topologies (Topologies d'equips) — Matthew Skelton i Manuel Pais
 112. Co-opetition (Coopetència) — Adam Brandenburger i Barry Nalebuff
 113. Competing on Analytics (Competir amb l'analítica) — Thomas Davenport i Jeanne Harris
+114. The Manager's Path (El camí del directiu) — Camille Fournier
