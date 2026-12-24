@@ -121,3 +121,4 @@ Podcast diari de resums de llibres de gestió empresarial, en català.
 112. Co-opetition (Coopetència) — Adam Brandenburger i Barry Nalebuff
 113. Competing on Analytics (Competir amb l'analítica) — Thomas Davenport i Jeanne Harris
 114. The Manager's Path (El camí del directiu) — Camille Fournier
+115. The Mythical Man-Month (El mite de l'home-mes) — Frederick P. Brooks

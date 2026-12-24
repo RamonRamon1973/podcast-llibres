@@ -24,6 +24,17 @@
     <itunes:type>episodic</itunes:type>
 
     <item>
+      <title>Ep. 115 — The Mythical Man-Month (El mite de l'home-mes), de Frederick P. Brooks</title>
+      <description>Per què afegir gent a un projecte que va tard el fa anar encara més tard? Frederick Brooks, des de la seva experiència dirigint el sistema operatiu de l'IBM System tres-seixanta, ens explica la llei de Brooks, el perill de l'optimisme en les estimacions, la integritat conceptual i l'equip quirúrgic. Resum i comentari del llibre en català.</description>
+      <enclosure url="https://op3.dev/e/raw.githubusercontent.com/RamonRamon1973/podcast-llibres/main/episodes/ep115.mp3" length="24483884" type="audio/mpeg"/>
+      <guid isPermaLink="false">gestio15-ep115</guid>
+      <pubDate>Thu, 24 Dec 2026 04:25:37 +0000</pubDate>
+      <itunes:duration>20:24</itunes:duration>
+      <itunes:episode>115</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+
+    <item>
       <title>Ep. 114 — The Manager's Path (El camí del directiu), de Camille Fournier</title>
       <description>Del primer cop que ajudes un company fins a dirigir una organització sencera: Camille Fournier dibuixa, etapa per etapa, com canvia l'ofici d'un directiu. Parlem de mentoria, converses individuals, delegació, retorn difícil i com gestionar cap amunt. Resum i comentari del llibre en català.</description>
       <enclosure url="https://op3.dev/e/raw.githubusercontent.com/RamonRamon1973/podcast-llibres/main/episodes/ep114.mp3" length="23110604" type="audio/mpeg"/>
