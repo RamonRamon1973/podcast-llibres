@@ -24,6 +24,17 @@
     <itunes:type>episodic</itunes:type>
 
     <item>
+      <title>Ep. 116 — Hooked (Enganxats): com construir productes que creen hàbit, de Nir Eyal</title>
+      <description>Per què hi ha productes que acaben formant part de la nostra rutina sense que ningú ens hi obligui? Nir Eyal ho explica amb el model del Hook: activador, acció, recompensa variable i inversió. Veiem-ne les idees clau, una nota crítica sobre l'ètica del disseny persuasiu i cinc accions per aplicar demà.</description>
+      <enclosure url="https://op3.dev/e/raw.githubusercontent.com/RamonRamon1973/podcast-llibres/main/episodes/ep116.mp3" length="24986444" type="audio/mpeg"/>
+      <guid isPermaLink="false">gestio15-ep116</guid>
+      <pubDate>Fri, 25 Dec 2026 04:21:38 +0000</pubDate>
+      <itunes:duration>20:49</itunes:duration>
+      <itunes:episode>116</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+
+    <item>
       <title>Ep. 115 — The Mythical Man-Month (El mite de l'home-mes), de Frederick P. Brooks</title>
       <description>Per què afegir gent a un projecte que va tard el fa anar encara més tard? Frederick Brooks, des de la seva experiència dirigint el sistema operatiu de l'IBM System tres-seixanta, ens explica la llei de Brooks, el perill de l'optimisme en les estimacions, la integritat conceptual i l'equip quirúrgic. Resum i comentari del llibre en català.</description>
       <enclosure url="https://op3.dev/e/raw.githubusercontent.com/RamonRamon1973/podcast-llibres/main/episodes/ep115.mp3" length="24483884" type="audio/mpeg"/>
