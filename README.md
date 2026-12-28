@@ -123,3 +123,4 @@ Podcast diari de resums de llibres de gestió empresarial, en català.
 114. The Manager's Path (El camí del directiu) — Camille Fournier
 115. The Mythical Man-Month (El mite de l'home-mes) — Frederick P. Brooks
 116. Hooked (Enganxats): com construir productes que creen hàbit — Nir Eyal
+117. Antifragile (Antifràgil) — Nassim Nicholas Taleb
