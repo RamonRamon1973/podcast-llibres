@@ -124,3 +124,4 @@ Podcast diari de resums de llibres de gestió empresarial, en català.
 115. The Mythical Man-Month (El mite de l'home-mes) — Frederick P. Brooks
 116. Hooked (Enganxats): com construir productes que creen hàbit — Nir Eyal
 117. Antifragile (Antifràgil) — Nassim Nicholas Taleb
+118. Posicionament: la batalla per la teva ment (Positioning) — Al Ries i Jack Trout

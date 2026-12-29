@@ -24,6 +24,17 @@
     <itunes:type>episodic</itunes:type>
 
     <item>
+      <title>Ep. 118 — Posicionament: la batalla per la teva ment (Positioning), de Al Ries i Jack Trout</title>
+      <description>Per què el millor producte no sempre guanya? Ries i Trout expliquen que la batalla es lliura dins la ment del client: l'escala mental, ser el primer, el cas Avis, trobar el teu forat i el perill de diluir la marca. Amb una nota crítica i cinc accions per aplicar demà. Resum i comentari del llibre en català.</description>
+      <enclosure url="https://op3.dev/e/raw.githubusercontent.com/RamonRamon1973/podcast-llibres/main/episodes/ep118.mp3" length="23072204" type="audio/mpeg"/>
+      <guid isPermaLink="false">gestio15-ep118</guid>
+      <pubDate>Tue, 29 Dec 2026 04:21:28 +0000</pubDate>
+      <itunes:duration>19:13</itunes:duration>
+      <itunes:episode>118</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+
+    <item>
       <title>Ep. 117 — Antifragile (Antifràgil), de Nassim Nicholas Taleb</title>
       <description>Què passa si el contrari de fràgil no és robust, sinó antifràgil? Taleb explica com construir organitzacions que surten reforçades del desordre: l'estratègia de la barra amb dos pesos, l'opcionalitat, la via negativa i la pell en joc. Amb una nota crítica i cinc accions per aplicar demà. Resum i comentari del llibre en català.</description>
       <enclosure url="https://op3.dev/e/raw.githubusercontent.com/RamonRamon1973/podcast-llibres/main/episodes/ep117.mp3" length="24227084" type="audio/mpeg"/>
