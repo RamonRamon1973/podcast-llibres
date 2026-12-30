@@ -24,6 +24,17 @@
     <itunes:type>episodic</itunes:type>
 
     <item>
+      <title>Ep. 111 — El libro de Team Topologies (Topologías de equipos), de Matthew Skelton y Manuel Pais, de Matthew Skelton y Manuel Pais</title>
+      <description>Resumen en castellano de Team Topologies (Topologías de equipos), de Matthew Skelton y Manuel Pais: la ley de Conway, la carga cognitiva, los cuatro tipos de equipo y los tres modos de interacción, una nota crítica y cinco acciones para aplicar mañana.</description>
+      <enclosure url="https://op3.dev/e/raw.githubusercontent.com/RamonRamon1973/podcast-llibres/main/episodes-es/ep111.mp3" length="20529644" type="audio/mpeg"/>
+      <guid isPermaLink="false">gestion15es-ep111</guid>
+      <pubDate>Wed, 30 Dec 2026 04:43:18 +0000</pubDate>
+      <itunes:duration>17:06</itunes:duration>
+      <itunes:episode>111</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+
+    <item>
       <title>Ep. 110 — El libro de Lean Thinking (Pensar en lean), de James P. Womack y Daniel T. Jones</title>
       <description>Resumen en castellano de Lean Thinking (Pensar en lean), de James P. Womack y Daniel T. Jones: los cinco principios —valor, flujo de valor, flujo, tirar y perfección—, casos como Lantech, Wiremold y Porsche, una nota crítica y cinco acciones para aplicar mañana.</description>
       <enclosure url="https://op3.dev/e/raw.githubusercontent.com/RamonRamon1973/podcast-llibres/main/episodes-es/ep110.mp3" length="20995244" type="audio/mpeg"/>
