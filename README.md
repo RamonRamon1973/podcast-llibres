@@ -126,3 +126,4 @@ Podcast diari de resums de llibres de gestió empresarial, en català.
 117. Antifragile (Antifràgil) — Nassim Nicholas Taleb
 118. Posicionament: la batalla per la teva ment (Positioning) — Al Ries i Jack Trout
 119. Purple Cow (La vaca lila): transforma el teu negoci essent extraordinari — Seth Godin
+120. Grit (La passió i la perseverança) — Angela Duckworth
