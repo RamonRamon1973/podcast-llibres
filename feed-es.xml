@@ -24,6 +24,17 @@
     <itunes:type>episodic</itunes:type>
 
     <item>
+      <title>Ep. 113 — El libro de Competing on Analytics (Competir con la analítica), de Thomas Davenport y Jeanne Harris</title>
+      <description>Competing on Analytics (Competir con la analítica), de Thomas Davenport y Jeanne Harris: la capacidad distintiva, el compromiso de la dirección, el modelo de madurez analítica y cómo decidir mejor con datos y experimentos. Análisis y comentario crítico del libro, en español.</description>
+      <enclosure url="https://op3.dev/e/raw.githubusercontent.com/RamonRamon1973/podcast-llibres/main/episodes-es/ep113.mp3" length="19627244" type="audio/mpeg"/>
+      <guid isPermaLink="false">gestion15es-ep113</guid>
+      <pubDate>Fri, 01 Jan 2027 04:47:08 +0000</pubDate>
+      <itunes:duration>16:21</itunes:duration>
+      <itunes:episode>113</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+
+    <item>
       <title>Ep. 112 — El libro de Co-opetition (Coopetencia), de Adam Brandenburger y Barry Nalebuff, de Adam Brandenburger y Barry Nalebuff</title>
       <description>Resumen de Co-opetition (Coopetencia), de Adam Brandenburger y Barry Nalebuff: la red de valor, el valor añadido, las cinco palancas del juego (PARTS) y cómo cooperar y competir a la vez.</description>
       <enclosure url="https://op3.dev/e/raw.githubusercontent.com/RamonRamon1973/podcast-llibres/main/episodes-es/ep112.mp3" length="19522124" type="audio/mpeg"/>
