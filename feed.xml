@@ -24,6 +24,17 @@
     <itunes:type>episodic</itunes:type>
 
     <item>
+      <title>Ep. 121 — Out of the Crisis (Fora de la crisi), de W. Edwards Deming</title>
+      <description>Per què la majoria dels problemes de la teva empresa no són culpa de les persones, sinó del sistema? Deming, el gurú de la qualitat que va transformar la indústria japonesa, ens explica la variació, la por i la direcció com a disseny del sistema. Amb idees clau, una nota crítica i cinc accions per aplicar demà. Resum i comentari del llibre en català.</description>
+      <enclosure url="https://op3.dev/e/raw.githubusercontent.com/RamonRamon1973/podcast-llibres/main/episodes/ep121.mp3" length="24760844" type="audio/mpeg"/>
+      <guid isPermaLink="false">gestio15-ep121</guid>
+      <pubDate>Fri, 01 Jan 2027 04:23:09 +0000</pubDate>
+      <itunes:duration>20:37</itunes:duration>
+      <itunes:episode>121</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+
+    <item>
       <title>Ep. 120 — Grit (La passió i la perseverança), de Angela Duckworth</title>
       <description>Per què el talent no n'hi ha prou? Angela Duckworth explica com la combinació de passió i perseverança separa els qui arriben lluny dels qui es queden pel camí. Veurem la pràctica deliberada, la regla dels cinc objectius, la cultura de la tenacitat i una nota crítica sobre els límits de la teoria. Resum i comentari del llibre en català.</description>
       <enclosure url="https://op3.dev/e/raw.githubusercontent.com/RamonRamon1973/podcast-llibres/main/episodes/ep120.mp3" length="24366764" type="audio/mpeg"/>
